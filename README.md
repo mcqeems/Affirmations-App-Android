@@ -24,3 +24,6 @@ Proyek ini dibangun dengan teknologi terbaru dalam ekosistem Android:
 2.  Klon atau unduh repositori ini.
 3.  Buka proyek di Android Studio.
 4.  Jalankan aplikasi pada emulator atau perangkat Android fisik.
+
+## Link Video Demo
+Youtube: https://youtu.be/XxZq5MHzRjA
